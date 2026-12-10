@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Search:</h1>
+        <form id="search-form" class="search-form">
+            <div class="form-row">
+                <label for="title-input">Title:</label>
+                <input id="title-input" name="title" type="text" required>
+            </div>
+            <div class="form-row">
+                <label for="type-select">Type:</label>
+                <select id="type-select" name="type">
+                    <option value="movie" selected>Movie</option>
+                    <option value="series">Series</option>
+                    <option value="episode">Episode</option>
+                </select>
+            </div>
+            <button type="submit" class="search-btn">Search</button>
+        </form>
+
+        <section id="results-section" class="results-section" hidden>
+            <h2>Films:</h2>
+            <div id="movies-list" class="movies-list"></div>
+            <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+        </section>
+
+        <p id="status-message" class="status-message" hidden></p>
+
+        <section id="details-section" class="details-section" hidden>
+            <h2>Film info:</h2>
+            <div id="movie-details" class="movie-details"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
